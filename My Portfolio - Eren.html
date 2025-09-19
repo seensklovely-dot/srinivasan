@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)file:///C:/Users/hp/Desktop/seenu/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <title>My Portfolio - Eren</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0b0d10;
+      color: #f0f0f0;
+    }
+    header {
+      background: #1c1f24;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #4f8cff;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 40px;
+    }
+    .card {
+      background: #1c1f24;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px auto;
+      max-width: 700px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    .skills span {
+      display: inline-block;
+      background: #4f8cff;
+      padding: 6px 12px;
+      margin: 5px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1c1f24;
+      margin-top: 30px;
+    }
+    button {
+      background: #4f8cff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>G.SRINIVASAN</h1>
+    <nav>
+      <a href="file:///C:/Users/hp/Desktop/seenu/index.html#about">About</a>
+      <a href="file:///C:/Users/hp/Desktop/seenu/index.html#skills">Skills</a>
+      <a href="file:///C:/Users/hp/Desktop/seenu/index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="card">
+    <h2>About Me</h2>
+    <p>Hello! I'm <strong>G.SRINIVASAN</strong>, a passionate developer who loves building web applications and improving football skills. 
+       I focus on fitness, productivity, and continuous growth.</p>
+  </section>
+
+  <section id="skills" class="card">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Node.js</span>
+      <span>Football</span>
+    </div>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p><strong>Mobile:</strong> +91 9361764394</p>
+    <p><strong>Gmail:</strong> <a href="mailto:yourname@gmail.com">seensklovely@gmail.com</a></p>
+    <p><strong>Backup Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    
+    <button onclick="sayHello()">Click Me</button>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>© <span id="year">2025</span> Eren's Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Show current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Simple JavaScript interaction
+    function sayHello() {
+      document.getElementById("message").innerText = "Thanks for visiting my portfolio!";
+    }
+  </script>
+
+
+</body></html>
